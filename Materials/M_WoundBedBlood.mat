@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_WoundBedBlood
+  m_Shader: {fileID: 4800000, guid: 16087c6eb80983042a5f652c703e0f93, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _Absorb: 0.0009
+    - _AcrossReach: 1.15
+    - _BelowFade: 0.0015
+    - _CellSize: 0.004
+    - _FillSeconds: 2.5
+    - _Coat: 0.95
+    - _CoatMinBelow: 0.0004
+    - _CoatAcross: 0.95
+    - _CoatFacing: 0.1
+    - _FilmOpacity: 0.7
+    - _FilmHeight: 0.0025
+    - _Gloss: 400
+    - _LampSpecular: 0.7
+    - _LevelWobble: 0.0008
+    - _MaxAlpha: 1
+    - _MaxDepth: 0.03
+    - _Meniscus: 0.0004
+    - _MinBelow: 0.002
+    - _MinLight: 0.4
+    - _OpeningGate: 0.03
+    - _PoolTop: 0.0028
+    - _Rim: 0.25
+    - _Ripple: 0.08
+    - _Specular: 1.1
+    - _ZTest: 4
+    m_Colors:
+    - _DeepColor: {r: 0.3, g: 0.008, b: 0.012, a: 1}
+    - _ThinColor: {r: 0.66, g: 0.05, b: 0.045, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

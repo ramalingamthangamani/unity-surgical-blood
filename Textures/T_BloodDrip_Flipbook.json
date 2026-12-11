@@ -1,0 +1,19 @@
+{
+  "columns": 15,
+  "rows": 5,
+  "frameCount": 74,
+  "cellWidth": 125,
+  "cellHeight": 409,
+  "cellAspect": 0.30544593528018943,
+  "sourceSize": [
+    4096,
+    2304
+  ],
+  "crop": [
+    1887,
+    0,
+    387,
+    1267
+  ],
+  "source": "BloodBody-001_EXR"
+}

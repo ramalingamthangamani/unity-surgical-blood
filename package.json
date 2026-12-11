@@ -1,0 +1,22 @@
+{
+  "name": "com.ram.surgical-blood",
+  "version": "1.0.0",
+  "displayName": "Surgical Blood",
+  "description": "Incision bleeding system for Unity 6 / URP 17: exposed-tissue blood overlay, skin-painted RenderTexture blood rivulets, wound-bed cut measurement, and optional flipbook decal trail. Zero host dependencies; connects via IWoundLine, IWoundSurface, IBloodCanvas, and IPaintableSurface.",
+  "unity": "6000.0",
+  "keywords": [
+    "vr",
+    "surgical",
+    "blood",
+    "decal",
+    "urp",
+    "shader"
+  ],
+  "author": {
+    "name": "Ram"
+  },
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "17.0.4"
+  },
+  "license": "MIT"
+}

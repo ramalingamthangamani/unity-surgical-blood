@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8910315b6f939b343be9c876ad9ef747, type: 3}
+  m_Name: WoundBedBlood_Incision
+  m_EditorClassIdentifier: 
+  maxHalfWidth: 0.012
+  gapFill: 1
+  minOpenHalfWidth: 0.012
+  minWidthEndFade: 0.03
+  endTaper: 0.005
+  depth: 0.0005
+  centreSag: 0
+  rowSpacing: 0.002
+  maxRows: 160
+  smoothing: 6
+  probeHalfSpan: 0.03
+  probeStep: 0.0015
+  probeReach: 0.02
+  gapDrop: 0.002
+  maxLipOffset: 0.005
+  borrowReach: 0.25
+  probeRowsPerFrame: 4

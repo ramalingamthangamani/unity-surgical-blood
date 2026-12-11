@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fceb529574caac447b2f1621e2cdd1d9, type: 3}
+  m_Name: BloodTrail_Incision
+  m_EditorClassIdentifier: 
+  surfaceLift: 0.002
+  sizeScale: 1
+  sizeJitter: 0
+  angleJitter: 0
+  maxStartDelay: 0
+  rateJitter: 0
+  maxDrops: 1
